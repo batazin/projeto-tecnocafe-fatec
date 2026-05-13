@@ -9,6 +9,7 @@ const PRODUTORES = [
     descricao: "Especializada em torrefação e experiências imersivas ligadas ao café especial.",
     estilo: "md:col-span-2 md:row-span-2 bg-[#2D452F] text-[#F5F1E9]", // Pine Green (Destaque Maior)
     temImagem: true,
+    imagem: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1170&auto=format&fit=crop"
   },
   {
     nome: "Take Coffee Brazil",
@@ -122,12 +123,13 @@ export default function CafeteriasGridSection() {
               {/* Se tiver imagem, aplica como background com overlay */}
               {item.temImagem && (
                 <>
+                  <img 
+                    src={item.imagem} 
+                    alt={item.nome}
+                    className="absolute inset-0 w-full h-full object-cover z-0 transition-transform duration-700 group-hover:scale-110"
+                  />
                   <div className="absolute inset-0 bg-black/40 z-0 transition-opacity group-hover:bg-black/50" />
                   <div className="absolute inset-0 bg-[#2D452F]/20 z-0 mix-blend-multiply" />
-                  <div className="absolute inset-0 flex items-center justify-center -z-10 bg-[#1a120d]">
-                     {/* Imagem Placeholder */}
-                     <span className="font-urbanist text-xs text-white/20 uppercase tracking-widest">[Foto Tosta Coffee]</span>
-                  </div>
                 </>
               )}
 

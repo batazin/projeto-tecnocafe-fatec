@@ -126,11 +126,12 @@ export default function HeroCoffeeGarca() {
             className="lg:col-span-5 relative"
           >
             <div className="aspect-4/5 rounded-4xl bg-[#3D2B1F] overflow-hidden shadow-2xl relative">
-               {/* Aqui entraria a foto dos Cafezais da região de Garça citada no texto */}
+               <img 
+                 src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1287&auto=format&fit=crop" 
+                 alt="Cafezais de Garça"
+                 className="absolute inset-0 w-full h-full object-cover opacity-80"
+               />
                <div className="absolute inset-0 bg-linear-to-t from-[#3D2B1F] via-transparent to-transparent z-10" />
-               <div className="flex items-center justify-center h-full text-[#F5F1E9]/20 font-urbanist italic">
-                 [Foto Premium Cafezais de Garça]
-               </div>
                
                {/* Selo Flutuante de IG */}
                <motion.div 

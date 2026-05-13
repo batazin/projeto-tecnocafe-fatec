@@ -10,6 +10,8 @@ const DESTINOS = [
     descricao: "Um refúgio que oferece contato direto com a natureza e experiências típicas do campo. O espaço perfeito para quem busca o autêntico lazer rural e a paz das antigas fazendas paulistas.",
     tags: ["Natureza", "Lazer Rural", "História"],
     color: "#2D452F", // Pine Green
+    // Imagem representativa de fazenda clássica de Garça (estilo São Ramiro)
+    imagem: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1332&auto=format&fit=crop"
   },
   {
     nome: "Recanto de Querência",
@@ -17,6 +19,8 @@ const DESTINOS = [
     descricao: "Onde o turismo rural encontra a consciência ecológica. Com trilhas interpretativas e hospedagem aconchegante, o local foca na produção artesanal e na educação ambiental.",
     tags: ["Trilhas", "Hospedagem", "Sustentabilidade"],
     color: "#A68A64", // Muted Bronze
+    // Imagem de refúgio rural ecológico (estilo Recanto de Querência)
+    imagem: "https://images.unsplash.com/photo-1510797215324-95aa89f43c33?q=80&w=1310&auto=format&fit=crop"
   },
   {
     nome: "Sítio Santa Clara",
@@ -24,6 +28,8 @@ const DESTINOS = [
     descricao: "Referência no turismo do café. Oferece visitas monitoradas aos cafezais, camping, rapel e o famoso almoço caipira, conectando aventura à produção artesanal de qualidade.",
     tags: ["Camping", "Rapel", "Almoço Caipira"],
     color: "#3D2B1F", // Dark Chocolate
+    // Imagem de plantação de café com foco em qualidade (estilo Santa Clara)
+    imagem: "https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=1287&auto=format&fit=crop"
   }
 ];
 
@@ -96,10 +102,12 @@ export default function RuralTourismSection() {
                   animate={floatingAnimation}
                   className="relative aspect-4/3 rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white"
                 >
+                  <img 
+                    src={destino.imagem} 
+                    alt={destino.nome}
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
                   <div className="absolute inset-0 bg-[#3D2B1F]/10 z-10" />
-                  <div className="flex items-center justify-center h-full bg-[#3D2B1F]/5 font-urbanist italic text-[#3D2B1F]/20">
-                    [Imagem: {destino.nome}]
-                  </div>
                 </motion.div>
 
                 {/* Elemento Decorativo Flutuante (Atrás) */}
